@@ -1,0 +1,12 @@
+theme = Catppuccin Mocha
+font-family = MartianMono Nerd Font Mono
+font-size = 10
+
+window-padding-x = 5
+window-padding-y = 5
+cursor-style = bar
+window-show-tab-bar = auto
+gtk-tabs-location = bottom
+gtk-wide-tabs = true
+window-new-tab-position = end
+gtk-titlebar-style = native
