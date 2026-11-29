@@ -35,5 +35,6 @@ These are all the list of program that has its own spaces in this dotfiles repo:
 - Tmux
 - Niri
 - Waybar
+- Mako
 
 That's it. Goodbye folks.
